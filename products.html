@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b0d">
+
+    <title>فروشگاه محصولات | TEHRAN RUNNING</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">TR</span>
+            <span class="logo-text">
+                TEHRAN
+                <strong>RUNNING</strong>
+            </span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="index.html#categories">دسته‌بندی</a>
+            <a href="products.html" class="active">فروشگاه</a>
+            <a href="index.html#about">درباره ما</a>
+            <a href="index.html#contact">تماس با ما</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="index.html#contact" class="icon-btn">⌕</a>
+            <button class="cart-btn">
+                🛒 <span id="cartCount">0</span>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<main class="all-products-page">
+
+    <section class="shop-hero">
+        <div class="container">
+            <span class="section-label">TEHRAN RUNNING STORE</span>
+            <h1>کالکشن کامل <span>محصولات</span></h1>
+            <p>بهترین انتخاب برای هر قدم، هر مسیر و هر سبک زندگی.</p>
+
+            <div class="breadcrumb">
+                <a href="index.html">صفحه اصلی</a>
+                <span>←</span>
+                <span>فروشگاه</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="container shop-content">
+
+        <div class="shop-toolbar">
+
+            <div>
+                <h2>تمام محصولات</h2>
+                <p id="productCount">۴ محصول</p>
+            </div>
+
+            <div class="shop-controls">
+
+                <input
+                    type="search"
+                    id="productSearch"
+                    placeholder="جستجوی کتونی..."
+                >
+
+                <select id="sortProducts">
+                    <option value="default">مرتب‌سازی پیش‌فرض</option>
+                    <option value="price-low">ارزان‌ترین</option>
+                    <option value="price-high">گران‌ترین</option>
+                    <option value="rating">بالاترین امتیاز</option>
+                    <option value="popular">پرفروش‌ترین</option>
+                    <option value="newest">جدیدترین</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="shop-filters">
+
+            <button class="filter-btn active" data-filter="all">همه محصولات</button>
+            <button class="filter-btn" data-filter="running">رانینگ</button>
+            <button class="filter-btn" data-filter="sport">اسپرت</button>
+            <button class="filter-btn" data-filter="daily">روزمره</button>
+            <button class="filter-btn" data-filter="special">کالکشن خاص</button>
+
+        </div>
+
+        <div class="product-grid" id="allProductsGrid">
+
+            <!-- Products are created with JavaScript -->
+
+        </div>
+
+        <p class="empty-message" id="shopEmpty" hidden>
+            محصولی با این مشخصات پیدا نشد.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="footer" id="contact">
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+            <h2>TEHRAN RUNNING</h2>
+            <p>هر قدم، یک قدم به جلو.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="products.html">فروشگاه</a>
+            <a href="index.html#about">درباره ما</a>
+            <a href="index.html#contact">تماس با ما</a>
+        </div>
+
+        <div class="footer-copy">
+            © 2026 Tehran Running. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/products.js"></script>
+
+</body>
+</html>
